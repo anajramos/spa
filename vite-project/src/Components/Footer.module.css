@@ -1,0 +1,17 @@
+/* src/components/Footer.module.css */
+.footer {
+    background-color: #2c3e50; /* Cor escura profissional */
+    color: #ecf0f1;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: auto; /* Ajuda a empurrar o footer para baixo se usar flexbox no container pai */
+    width: 100%;
+    border-top: 3px solid #3498db; /* Detalhe em azul */
+}
+
+.text {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}

@@ -1,0 +1,72 @@
+/* src/pages/Sobre.module.css */
+.container {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+    animation: fadeIn 0.8s ease-in;
+}
+
+.container h1 {
+    color: #2c3e50;
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.introText {
+    font-size: 1.2rem;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto 50px;
+    line-height: 1.6;
+}
+
+.mvvContainer {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.mvvItem {
+    flex: 1;
+    background-color: #fdffdf; /* Um fundo sutilmente diferente */
+    padding: 30px;
+    border-radius: 12px;
+    border-bottom: 4px solid #3498db;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.mvvItem:hover {
+    transform: translateY(-10px);
+    background-color: #ffffff;
+}
+
+.mvvItem h3 {
+    color: #3498db;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.mvvItem p {
+    color: #666;
+    line-height: 1.5;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Responsividade para tablets e celulares */
+@media (max-width: 768px) {
+    .mvvContainer {
+        flex-direction: column;
+    }
+    
+    .container h1 {
+        font-size: 2rem;
+    }
+}

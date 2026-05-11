@@ -1,0 +1,40 @@
+/* src/components/Navbar.module.css */
+.nav {
+  display: flex;
+  align-items: center;
+}
+
+.list {
+  display: flex;
+  list-style: none; /* Remove as bolinhas da lista */
+  margin: 0;
+  padding: 0;
+  gap: 20px; /* Espaçamento entre os itens */
+}
+
+.item {
+  position: relative;
+}
+
+.link {
+  text-decoration: none;
+  color: #ecf0f1; /* Cor clara para contrastar com o Header escuro */
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.link:hover {
+  color: #3498db; /* Muda para azul ao passar o mouse */
+}
+
+/* Estilo para quando a tela for pequena */
+@media (max-width: 768px) {
+  .list {
+    gap: 10px;
+  }
+  
+  .link {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,46 @@
+/* src/pages/NotFound.module.css */
+.container {
+    height: 70vh; /* Ocupa a maior parte da altura da tela */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    animation: zoomIn 0.4s ease-out;
+}
+
+.container h1 {
+    font-size: 8rem;
+    margin: 0;
+    color: #e74c3c; /* Vermelho para erro */
+    font-weight: 800;
+}
+
+.container p {
+    font-size: 1.5rem;
+    color: #7f8c8d;
+    margin-bottom: 30px;
+}
+
+.btnVoltar {
+    background-color: #3498db;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px; /* Estilo de pílula */
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+.btnVoltar:hover {
+    background-color: #2980b9;
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+}
+
+@keyframes zoomIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
